@@ -1,5 +1,7 @@
 # Design Project OS
 
+![Design Project OS — folder and file structure overview](assets/structure-overview.jpeg)
+
 A lightweight file-and-folder system for organizing design project work — grown out of real use, not designed in the abstract.
 
 ## Where this comes from
